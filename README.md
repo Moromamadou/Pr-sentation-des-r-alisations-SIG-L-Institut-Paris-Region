@@ -9,7 +9,7 @@
 
 **Période :** Octobre 2023 – Avril 2026
 
-**Contrat :** Alternance suivie de sept mois en CDD
+
 
 ---
 
